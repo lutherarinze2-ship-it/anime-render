@@ -1,0 +1,37 @@
+div{
+    padding: 20px;
+    width: 90%;
+margin: 70px    ;
+    height: fit-content;
+    background:linear-gradient(to bottom,blue, cyan);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    margin: 50px;
+    background-repeat: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button{
+    color: white;
+    background: transparent;
+    border: white 2px solid;
+    outline: none;
+    margin: 10px 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    backdrop-filter: blur(20px);
+}
+
+.active{
+    background: grey;
+    border: 10px solid black;
+}
+
+.adjusted{
+    border: 1px dotted green;
+}
